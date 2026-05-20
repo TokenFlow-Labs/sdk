@@ -1,20 +1,28 @@
 # TokenFlow SDK
 
-TokenFlow Protocol 用户开发工具包。
+User development toolkit for [TokenFlow Protocol](https://github.com/TokenFlow-Labs).
 
-## 语言支持
+## Language Support
 
-| SDK | 语言 | 兼容 |
-|-----|------|------|
-| Python SDK | Python 3.8+ | OpenAI Python SDK 调用格式 |
-| TypeScript SDK | TypeScript 5.x | OpenAI Node SDK 调用格式 |
+| SDK | Language | Compatible With |
+|-----|----------|----------------|
+| Python SDK | Python 3.8+ | OpenAI Python SDK calling format |
+| TypeScript SDK | TypeScript 5.x | OpenAI Node SDK calling format |
 
-## 核心特性
+## Core Features
 
-- **无感支付**：SDK 自动处理签名与支付，开发者无需关心链上交互
-- **OpenAI 兼容**：替换 base_url 即可迁移，零代码改动
-- **多供应商**：一次接入，使用多家模型，统一结算
+- **Invisible Payment**: SDK auto-handles signing and payment; developers don't need to worry about on-chain interaction
+- **OpenAI Compatible**: Swap the `base_url` and migrate with zero code changes
+- **Multi-Provider**: Connect once, use multiple models, settle with one wallet
 
-## 接口标准
+## Interface Standard
 
-详见 [SPEC.md](../SPEC.md) 第 6 节。
+See [SPEC.md](https://github.com/TokenFlow-Labs/spec/blob/master/SPEC.md) Section 6.
+
+## Related Repositories
+
+| Repository | Description |
+|------------|-------------|
+| [spec](https://github.com/TokenFlow-Labs/spec) | Protocol specification & interface definitions |
+| [contracts](https://github.com/TokenFlow-Labs/contracts) | Smart contracts — Vault & Settlement |
+| [gateway](https://github.com/TokenFlow-Labs/gateway) | Provider gateway |
